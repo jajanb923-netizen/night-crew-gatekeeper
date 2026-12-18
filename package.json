@@ -1,0 +1,29 @@
+{
+  "name": "night-crew-gatekeeper",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "start": "tsx quickstart.ts",
+    "typecheck": "tsc --noEmit",
+    "validate": "omega validate --spec omega.agent.json --json",
+    "workflow": "omega workflow run omega.workflow.json --input \"hello\" --json",
+    "framework": "omega framework check .omega/framework/*/omega.framework.json --json",
+    "check:scaffold": "tsx scripts/check-scaffold.ts",
+    "prepack": "npm run check:scaffold",
+    "crew": "tsx src/main.ts",
+    "crew:once": "tsx src/main.ts --once",
+    "test": "node --import tsx --test test/*.test.ts"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "1.0.1",
+    "@future-agi/omega-memory": "^1.0.1",
+    "@future-agi/omega-sdk": "^1.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.21",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  },
+  "license": "MIT",
+  "description": "Gatekeeper Night Crew: Omega agents that guard a repo overnight \u2014 SonarQube issues, dependency watch, flaky tests and docs drift, fixed by Tirion, merged only when tests and the SonarQube quality gate pass."
+}
