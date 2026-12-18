@@ -1,0 +1,195 @@
+{"ts":"2026-12-18T15:00:02.737Z","role":"crew","event":"start","message":"run night-2026-12-18T15-00-02-735Z cycle=0 hours=6.5 intervalMin=35 tirionCmd=/home/hatch/workspace/wemakedevs-night-shift/run-tirion-crew.sh project=jajanb923-netizen_night-crew-gatekeeper"}
+{"ts":"2026-12-18T15:00:03.982Z","role":"scout","event":"gate","message":"SonarQube main gate: OK"}
+{"ts":"2026-12-18T15:00:05.463Z","role":"scout","event":"sonar-issues","message":"0 open SonarQube issues"}
+{"ts":"2026-12-18T15:00:08.400Z","role":"scout","event":"npm-outdated","message":"1 safe dependency updates"}
+{"ts":"2026-12-18T15:00:09.780Z","role":"scout","event":"npm-audit","message":"0 vulnerable dependencies (needs human)"}
+{"ts":"2026-12-18T15:00:09.785Z","role":"scout","event":"docs-drift","message":"0 documented scripts missing"}
+{"ts":"2026-12-18T15:00:09.787Z","role":"scout","event":"enqueue","message":"1 findings seen, 1 new, 1 safe queued"}
+{"ts":"2026-12-18T15:00:09.788Z","role":"dispatcher","event":"dispatch","message":"Update @future-agi/omega-core 1.0.1 -> 1.5.0 (attempt 1)"}
+{"ts":"2026-12-18T15:00:49.394Z","role":"dispatcher","event":"result","message":"changed=true rateLimited=true note= 8000, Used 5041, Requested 5636. Please try again in 20.0775s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settin…\ntirion: completed in 27s, 1 tool call, openai/gpt-oss-120b, 10,879 input and 231 output tokens, $0.003752, session sess_b2674d4657a1b190\n npm install code=0"}
+{"ts":"2026-12-18T15:00:59.730Z","role":"verifier","event":"decision","message":"Update @future-agi/omega-core 1.0.1 -> 1.5.0: tests=green branchGate=UNKNOWN mainGate=OK files=2 added=6 -> MERGE (Branch gate not computed and main gate passed before merge)"}
+{"ts":"2026-12-18T15:01:01.033Z","role":"verifier","event":"done","message":"Update @future-agi/omega-core 1.0.1 -> 1.5.0: merged"}
+{"ts":"2026-12-18T15:01:01.036Z","role":"crew","event":"backoff","message":"Tirion/Groq rate limited; extra 10 min backoff"}
+{"ts":"2026-12-18T15:01:01.036Z","role":"crew","event":"wait","message":"next cycle in ~45 min"}
+{"ts":"2026-12-18T15:06:02.055Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=1"}
+{"ts":"2026-12-18T15:06:03.635Z","role":"scout","event":"flaky-round","message":"test rounds true,true -> pass"}
+{"ts":"2026-12-18T15:11:04.924Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=1"}
+{"ts":"2026-12-18T15:16:06.080Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=1"}
+{"ts":"2026-12-18T15:21:07.366Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=1"}
+{"ts":"2026-12-18T15:26:08.607Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=1"}
+{"ts":"2026-12-18T15:31:09.802Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=1"}
+{"ts":"2026-12-18T15:36:11.276Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=1"}
+{"ts":"2026-12-18T15:41:12.386Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=1"}
+{"ts":"2026-12-18T15:46:02.495Z","role":"scout","event":"gate","message":"SonarQube main gate: OK"}
+{"ts":"2026-12-18T15:46:22.505Z","role":"scout","event":"sonar-issues","message":"SonarQube issues fetch failed: TimeoutError: The operation was aborted due to timeout"}
+{"ts":"2026-12-18T15:46:25.016Z","role":"scout","event":"npm-outdated","message":"0 safe dependency updates"}
+{"ts":"2026-12-18T15:46:26.087Z","role":"scout","event":"npm-audit","message":"0 vulnerable dependencies (needs human)"}
+{"ts":"2026-12-18T15:46:26.092Z","role":"scout","event":"docs-drift","message":"0 documented scripts missing"}
+{"ts":"2026-12-18T15:46:26.096Z","role":"scout","event":"enqueue","message":"0 findings seen, 0 new, 0 safe queued"}
+{"ts":"2026-12-18T15:46:26.097Z","role":"dispatcher","event":"idle","message":"no safe queued finding this cycle"}
+{"ts":"2026-12-18T15:46:26.100Z","role":"crew","event":"wait","message":"next cycle in ~35 min"}
+{"ts":"2026-12-18T15:51:27.530Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=2"}
+{"ts":"2026-12-18T15:51:29.585Z","role":"scout","event":"flaky-round","message":"test rounds true,true -> pass"}
+{"ts":"2026-12-18T15:54:54.094Z","role":"crew","event":"resume","message":"run night-2026-12-18T15-00-02-735Z cycle=2 hours=5.6 intervalMin=35 tirionCmd=/home/hatch/workspace/wemakedevs-night-shift/run-tirion-crew.sh project=jajanb923-netizen_night-crew-gatekeeper"}
+{"ts":"2026-12-18T15:54:55.614Z","role":"scout","event":"gate","message":"SonarQube main gate: OK"}
+{"ts":"2026-12-18T15:54:57.000Z","role":"scout","event":"sonar-issues","message":"0 open SonarQube issues"}
+{"ts":"2026-12-18T15:55:00.000Z","role":"scout","event":"npm-outdated","message":"0 safe dependency updates"}
+{"ts":"2026-12-18T15:55:01.207Z","role":"scout","event":"npm-audit","message":"0 vulnerable dependencies (needs human)"}
+{"ts":"2026-12-18T15:55:01.208Z","role":"scout","event":"docs-drift","message":"0 documented scripts missing"}
+{"ts":"2026-12-18T15:55:01.210Z","role":"scout","event":"enqueue","message":"0 findings seen, 0 new, 0 safe queued"}
+{"ts":"2026-12-18T15:55:01.210Z","role":"dispatcher","event":"idle","message":"no safe queued finding this cycle"}
+{"ts":"2026-12-18T15:55:01.213Z","role":"crew","event":"wait","message":"next cycle in ~35 min"}
+{"ts":"2026-12-18T16:00:02.419Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=3"}
+{"ts":"2026-12-18T16:00:04.291Z","role":"scout","event":"flaky-round","message":"test rounds true,true -> pass"}
+{"ts":"2026-12-18T16:05:05.637Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=3"}
+{"ts":"2026-12-18T16:10:06.697Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=3"}
+{"ts":"2026-12-18T16:15:07.765Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=3"}
+{"ts":"2026-12-18T16:20:09.048Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=3"}
+{"ts":"2026-12-18T16:25:10.228Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=3"}
+{"ts":"2026-12-18T16:30:02.498Z","role":"scout","event":"gate","message":"SonarQube main gate: OK"}
+{"ts":"2026-12-18T16:30:22.514Z","role":"scout","event":"sonar-issues","message":"SonarQube issues fetch failed: TimeoutError: The operation was aborted due to timeout"}
+{"ts":"2026-12-18T16:30:25.198Z","role":"scout","event":"npm-outdated","message":"0 safe dependency updates"}
+{"ts":"2026-12-18T16:30:26.193Z","role":"scout","event":"npm-audit","message":"0 vulnerable dependencies (needs human)"}
+{"ts":"2026-12-18T16:30:26.197Z","role":"scout","event":"docs-drift","message":"0 documented scripts missing"}
+{"ts":"2026-12-18T16:30:26.206Z","role":"scout","event":"enqueue","message":"0 findings seen, 0 new, 0 safe queued"}
+{"ts":"2026-12-18T16:30:26.206Z","role":"dispatcher","event":"idle","message":"no safe queued finding this cycle"}
+{"ts":"2026-12-18T16:30:26.217Z","role":"crew","event":"wait","message":"next cycle in ~35 min"}
+{"ts":"2026-12-18T16:35:27.521Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=4"}
+{"ts":"2026-12-18T16:35:29.229Z","role":"scout","event":"flaky-round","message":"test rounds true,true -> pass"}
+{"ts":"2026-12-18T16:40:30.508Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=4"}
+{"ts":"2026-12-18T16:45:31.699Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=4"}
+{"ts":"2026-12-18T16:50:32.713Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=4"}
+{"ts":"2026-12-18T16:55:34.079Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=4"}
+{"ts":"2026-12-18T17:00:35.065Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=4"}
+{"ts":"2026-12-18T17:05:27.410Z","role":"scout","event":"gate","message":"SonarQube main gate: OK"}
+{"ts":"2026-12-18T17:05:47.416Z","role":"scout","event":"sonar-issues","message":"SonarQube issues fetch failed: TimeoutError: The operation was aborted due to timeout"}
+{"ts":"2026-12-18T17:05:50.169Z","role":"scout","event":"npm-outdated","message":"0 safe dependency updates"}
+{"ts":"2026-12-18T17:05:51.404Z","role":"scout","event":"npm-audit","message":"0 vulnerable dependencies (needs human)"}
+{"ts":"2026-12-18T17:05:51.409Z","role":"scout","event":"docs-drift","message":"0 documented scripts missing"}
+{"ts":"2026-12-18T17:05:51.416Z","role":"scout","event":"enqueue","message":"0 findings seen, 0 new, 0 safe queued"}
+{"ts":"2026-12-18T17:05:51.416Z","role":"dispatcher","event":"idle","message":"no safe queued finding this cycle"}
+{"ts":"2026-12-18T17:05:51.423Z","role":"crew","event":"wait","message":"next cycle in ~35 min"}
+{"ts":"2026-12-18T17:10:52.389Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=5"}
+{"ts":"2026-12-18T17:10:53.993Z","role":"scout","event":"flaky-round","message":"test rounds true,true -> pass"}
+{"ts":"2026-12-18T17:15:55.132Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=5"}
+{"ts":"2026-12-18T17:20:56.596Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=5"}
+{"ts":"2026-12-18T17:25:57.838Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=5"}
+{"ts":"2026-12-18T17:30:58.998Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=5"}
+{"ts":"2026-12-18T17:36:00.763Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=5"}
+{"ts":"2026-12-18T17:40:52.549Z","role":"scout","event":"gate","message":"SonarQube main gate: OK"}
+{"ts":"2026-12-18T17:41:12.581Z","role":"scout","event":"sonar-issues","message":"SonarQube issues fetch failed: TimeoutError: The operation was aborted due to timeout"}
+{"ts":"2026-12-18T17:41:14.911Z","role":"scout","event":"npm-outdated","message":"0 safe dependency updates"}
+{"ts":"2026-12-18T17:41:16.061Z","role":"scout","event":"npm-audit","message":"0 vulnerable dependencies (needs human)"}
+{"ts":"2026-12-18T17:41:16.063Z","role":"scout","event":"docs-drift","message":"0 documented scripts missing"}
+{"ts":"2026-12-18T17:41:16.068Z","role":"scout","event":"enqueue","message":"0 findings seen, 0 new, 0 safe queued"}
+{"ts":"2026-12-18T17:41:16.068Z","role":"dispatcher","event":"idle","message":"no safe queued finding this cycle"}
+{"ts":"2026-12-18T17:41:16.089Z","role":"crew","event":"wait","message":"next cycle in ~35 min"}
+{"ts":"2026-12-18T17:46:17.438Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=6"}
+{"ts":"2026-12-18T17:46:19.093Z","role":"scout","event":"flaky-round","message":"test rounds true,true -> pass"}
+{"ts":"2026-12-18T17:51:20.326Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=6"}
+{"ts":"2026-12-18T17:56:21.565Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=6"}
+{"ts":"2026-12-18T18:01:22.942Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=6"}
+{"ts":"2026-12-18T18:04:06.525Z","role":"crew","event":"resume","message":"run night-2026-12-18T15-00-02-735Z cycle=6 hours=3.6 intervalMin=35 tirionCmd=/home/hatch/workspace/wemakedevs-night-shift/run-tirion-crew.sh project=jajanb923-netizen_night-crew-gatekeeper"}
+{"ts":"2026-12-18T18:04:08.428Z","role":"scout","event":"gate","message":"SonarQube main gate: OK"}
+{"ts":"2026-12-18T18:04:09.810Z","role":"scout","event":"sonar-issues","message":"0 open SonarQube issues"}
+{"ts":"2026-12-18T18:04:12.326Z","role":"scout","event":"npm-outdated","message":"0 safe dependency updates"}
+{"ts":"2026-12-18T18:04:13.527Z","role":"scout","event":"npm-audit","message":"0 vulnerable dependencies (needs human)"}
+{"ts":"2026-12-18T18:04:13.529Z","role":"scout","event":"docs-drift","message":"0 documented scripts missing"}
+{"ts":"2026-12-18T18:04:13.530Z","role":"scout","event":"enqueue","message":"0 findings seen, 0 new, 0 safe queued"}
+{"ts":"2026-12-18T18:04:13.531Z","role":"dispatcher","event":"idle","message":"no safe queued finding this cycle"}
+{"ts":"2026-12-18T18:04:13.539Z","role":"crew","event":"wait","message":"next cycle in ~35 min"}
+{"ts":"2026-12-18T18:09:14.432Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=7"}
+{"ts":"2026-12-18T18:09:15.976Z","role":"scout","event":"flaky-round","message":"test rounds true,true -> pass"}
+{"ts":"2026-12-18T18:14:16.995Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=7"}
+{"ts":"2026-12-18T18:19:18.123Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=7"}
+{"ts":"2026-12-18T18:24:19.519Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=7"}
+{"ts":"2026-12-18T18:29:21.030Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=7"}
+{"ts":"2026-12-18T18:34:22.134Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=7"}
+{"ts":"2026-12-18T18:39:14.472Z","role":"scout","event":"gate","message":"SonarQube main gate: OK"}
+{"ts":"2026-12-18T18:39:34.496Z","role":"scout","event":"sonar-issues","message":"SonarQube issues fetch failed: TimeoutError: The operation was aborted due to timeout"}
+{"ts":"2026-12-18T18:39:36.537Z","role":"scout","event":"npm-outdated","message":"0 safe dependency updates"}
+{"ts":"2026-12-18T18:39:37.695Z","role":"scout","event":"npm-audit","message":"0 vulnerable dependencies (needs human)"}
+{"ts":"2026-12-18T18:39:37.699Z","role":"scout","event":"docs-drift","message":"0 documented scripts missing"}
+{"ts":"2026-12-18T18:39:37.707Z","role":"scout","event":"enqueue","message":"0 findings seen, 0 new, 0 safe queued"}
+{"ts":"2026-12-18T18:39:37.707Z","role":"dispatcher","event":"idle","message":"no safe queued finding this cycle"}
+{"ts":"2026-12-18T18:39:37.723Z","role":"crew","event":"wait","message":"next cycle in ~35 min"}
+{"ts":"2026-12-18T18:44:38.875Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=8"}
+{"ts":"2026-12-18T18:44:40.600Z","role":"scout","event":"flaky-round","message":"test rounds true,true -> pass"}
+{"ts":"2026-12-18T18:49:41.498Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=8"}
+{"ts":"2026-12-18T18:54:42.792Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=8"}
+{"ts":"2026-12-18T18:59:43.938Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=8"}
+{"ts":"2026-12-18T19:04:45.129Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=8"}
+{"ts":"2026-12-18T19:09:46.396Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=8"}
+{"ts":"2026-12-18T19:14:38.819Z","role":"scout","event":"gate","message":"SonarQube main gate: OK"}
+{"ts":"2026-12-18T19:14:58.834Z","role":"scout","event":"sonar-issues","message":"SonarQube issues fetch failed: TimeoutError: The operation was aborted due to timeout"}
+{"ts":"2026-12-18T19:15:00.922Z","role":"scout","event":"npm-outdated","message":"0 safe dependency updates"}
+{"ts":"2026-12-18T19:15:01.902Z","role":"scout","event":"npm-audit","message":"0 vulnerable dependencies (needs human)"}
+{"ts":"2026-12-18T19:15:01.904Z","role":"scout","event":"docs-drift","message":"0 documented scripts missing"}
+{"ts":"2026-12-18T19:15:01.908Z","role":"scout","event":"enqueue","message":"0 findings seen, 0 new, 0 safe queued"}
+{"ts":"2026-12-18T19:15:01.909Z","role":"dispatcher","event":"idle","message":"no safe queued finding this cycle"}
+{"ts":"2026-12-18T19:15:01.925Z","role":"crew","event":"wait","message":"next cycle in ~35 min"}
+{"ts":"2026-12-18T19:20:03.205Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=9"}
+{"ts":"2026-12-18T19:20:04.880Z","role":"scout","event":"flaky-round","message":"test rounds true,true -> pass"}
+{"ts":"2026-12-18T19:25:06.044Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=9"}
+{"ts":"2026-12-18T19:30:07.305Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=9"}
+{"ts":"2026-12-18T19:35:08.566Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=9"}
+{"ts":"2026-12-18T19:40:09.745Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=9"}
+{"ts":"2026-12-18T19:45:11.004Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=9"}
+{"ts":"2026-12-18T20:00:15.150Z","role":"crew","event":"resume","message":"run night-2026-12-18T15-00-02-735Z cycle=9 hours=2 intervalMin=35 tirionCmd=/home/hatch/workspace/wemakedevs-night-shift/run-tirion-crew.sh project=jajanb923-netizen_night-crew-gatekeeper"}
+{"ts":"2026-12-18T20:00:16.658Z","role":"scout","event":"gate","message":"SonarQube main gate: OK"}
+{"ts":"2026-12-18T20:00:18.110Z","role":"scout","event":"sonar-issues","message":"0 open SonarQube issues"}
+{"ts":"2026-12-18T20:00:20.241Z","role":"scout","event":"npm-outdated","message":"0 safe dependency updates"}
+{"ts":"2026-12-18T20:00:21.570Z","role":"scout","event":"npm-audit","message":"0 vulnerable dependencies (needs human)"}
+{"ts":"2026-12-18T20:00:21.572Z","role":"scout","event":"docs-drift","message":"0 documented scripts missing"}
+{"ts":"2026-12-18T20:00:21.573Z","role":"scout","event":"enqueue","message":"0 findings seen, 0 new, 0 safe queued"}
+{"ts":"2026-12-18T20:00:21.574Z","role":"dispatcher","event":"idle","message":"no safe queued finding this cycle"}
+{"ts":"2026-12-18T20:00:21.588Z","role":"crew","event":"wait","message":"next cycle in ~35 min"}
+{"ts":"2026-12-18T20:05:23.267Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=10"}
+{"ts":"2026-12-18T20:05:26.172Z","role":"scout","event":"flaky-round","message":"test rounds true,true -> pass"}
+{"ts":"2026-12-18T20:10:27.398Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=10"}
+{"ts":"2026-12-18T20:15:28.698Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=10"}
+{"ts":"2026-12-18T20:20:29.915Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=10"}
+{"ts":"2026-12-18T20:25:31.085Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=10"}
+{"ts":"2026-12-18T20:30:32.376Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=10"}
+{"ts":"2026-12-18T20:35:22.962Z","role":"scout","event":"gate","message":"SonarQube main gate: OK"}
+{"ts":"2026-12-18T20:35:42.977Z","role":"scout","event":"sonar-issues","message":"SonarQube issues fetch failed: TimeoutError: The operation was aborted due to timeout"}
+{"ts":"2026-12-18T20:35:45.314Z","role":"scout","event":"npm-outdated","message":"0 safe dependency updates"}
+{"ts":"2026-12-18T20:35:46.550Z","role":"scout","event":"npm-audit","message":"0 vulnerable dependencies (needs human)"}
+{"ts":"2026-12-18T20:35:46.556Z","role":"scout","event":"docs-drift","message":"0 documented scripts missing"}
+{"ts":"2026-12-18T20:35:46.558Z","role":"scout","event":"enqueue","message":"0 findings seen, 0 new, 0 safe queued"}
+{"ts":"2026-12-18T20:35:46.559Z","role":"dispatcher","event":"idle","message":"no safe queued finding this cycle"}
+{"ts":"2026-12-18T20:35:46.575Z","role":"crew","event":"wait","message":"next cycle in ~35 min"}
+{"ts":"2026-12-18T20:40:47.860Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=11"}
+{"ts":"2026-12-18T20:40:49.445Z","role":"scout","event":"flaky-round","message":"test rounds true,true -> pass"}
+{"ts":"2026-12-18T20:45:50.369Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=11"}
+{"ts":"2026-12-18T20:50:51.723Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=11"}
+{"ts":"2026-12-18T20:55:53.020Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=11"}
+{"ts":"2026-12-18T21:00:54.209Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=11"}
+{"ts":"2026-12-18T21:05:55.504Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=11"}
+{"ts":"2026-12-18T21:10:47.935Z","role":"scout","event":"gate","message":"SonarQube main gate: OK"}
+{"ts":"2026-12-18T21:11:07.965Z","role":"scout","event":"sonar-issues","message":"SonarQube issues fetch failed: TimeoutError: The operation was aborted due to timeout"}
+{"ts":"2026-12-18T21:11:10.231Z","role":"scout","event":"npm-outdated","message":"0 safe dependency updates"}
+{"ts":"2026-12-18T21:11:11.378Z","role":"scout","event":"npm-audit","message":"0 vulnerable dependencies (needs human)"}
+{"ts":"2026-12-18T21:11:11.384Z","role":"scout","event":"docs-drift","message":"0 documented scripts missing"}
+{"ts":"2026-12-18T21:11:11.391Z","role":"scout","event":"enqueue","message":"0 findings seen, 0 new, 0 safe queued"}
+{"ts":"2026-12-18T21:11:11.392Z","role":"dispatcher","event":"idle","message":"no safe queued finding this cycle"}
+{"ts":"2026-12-18T21:11:11.408Z","role":"crew","event":"wait","message":"next cycle in ~35 min"}
+{"ts":"2026-12-18T21:16:12.558Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=12"}
+{"ts":"2026-12-18T21:16:14.048Z","role":"scout","event":"flaky-round","message":"test rounds true,true -> pass"}
+{"ts":"2026-12-18T21:21:15.169Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=12"}
+{"ts":"2026-12-18T21:26:16.304Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=12"}
+{"ts":"2026-12-18T21:31:17.494Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=12"}
+{"ts":"2026-12-18T21:36:18.744Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=12"}
+{"ts":"2026-12-18T21:41:19.871Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=12"}
+{"ts":"2026-12-18T21:46:12.330Z","role":"scout","event":"gate","message":"SonarQube main gate: OK"}
+{"ts":"2026-12-18T21:46:32.342Z","role":"scout","event":"sonar-issues","message":"SonarQube issues fetch failed: TimeoutError: The operation was aborted due to timeout"}
+{"ts":"2026-12-18T21:46:34.633Z","role":"scout","event":"npm-outdated","message":"0 safe dependency updates"}
+{"ts":"2026-12-18T21:46:35.807Z","role":"scout","event":"npm-audit","message":"0 vulnerable dependencies (needs human)"}
+{"ts":"2026-12-18T21:46:35.812Z","role":"scout","event":"docs-drift","message":"0 documented scripts missing"}
+{"ts":"2026-12-18T21:46:35.819Z","role":"scout","event":"enqueue","message":"0 findings seen, 0 new, 0 safe queued"}
+{"ts":"2026-12-18T21:46:35.819Z","role":"dispatcher","event":"idle","message":"no safe queued finding this cycle"}
+{"ts":"2026-12-18T21:46:35.831Z","role":"crew","event":"wait","message":"next cycle in ~35 min"}
+{"ts":"2026-12-18T21:51:36.984Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=13"}
+{"ts":"2026-12-18T21:51:38.782Z","role":"scout","event":"flaky-round","message":"test rounds true,true -> pass"}
+{"ts":"2026-12-18T21:56:39.806Z","role":"crew","event":"heartbeat","message":"alive, main gate=OK, cycle=13"}
+{"ts":"2026-12-18T22:00:16.911Z","role":"crew","event":"finish","message":"cycles=13 gateBefore=OK gateAfter=OK"}
