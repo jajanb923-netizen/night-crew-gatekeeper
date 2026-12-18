@@ -14,7 +14,7 @@ export function buildBrief(f: Finding): string {
   if (f.file) lines.push(`file: ${f.file}`);
   if (f.rule) lines.push(`rule: ${f.rule}`);
   if (f.source) lines.push(`source: ${f.source}`);
-  lines.push('rules: fix exactly this one finding; smallest change; never edit sonar-project.properties or env files; never weaken or delete tests; dependency updates install the exact newer version named in the title; do not commit.');
+  lines.push('rules: use ONLY the shell tool, never apply_patch or file tools; fix exactly this one finding; smallest change; never edit sonar-project.properties or env files; never weaken or delete tests; dependency updates: edit package.json to the exact newer version named in the title and nothing else; do not run npm install (sandbox has no network, the crew installs after you); do not commit.');
   return lines.join('\n');
 }
 
@@ -57,11 +57,19 @@ export async function dispatch(
     return { ok: false, branch, changed: false, rateLimited, note: tail(out, 500) };
   }
 
+  // Tirion's sandbox has no network: it edits package.json, the crew
+  // materialises the dependency change (lockfile + node_modules) here.
+  let installNote = '';
+  if (f.source === 'dependency') {
+    const install = await run('npm', ['install', '--ignore-scripts'], { cwd, timeoutMs: 300_000 });
+    installNote = ` npm install code=${install.code}`;
+    if (install.code !== 0) installNote += ` ${tail(install.stderr, 300)}`;
+  }
   await git(['add', '-A', '--', '.', ':!runs'], { cwd });
   // commit
   const title = f.title ?? 'fix';
   await git(['commit', '-m', `fix(night-crew): ${title}`], { cwd });
 
-  return { ok: true, branch, changed: true, rateLimited, note: tail(out, 500) };
+  return { ok: true, branch, changed: true, rateLimited, note: tail(out, 500) + installNote };
 }
 
