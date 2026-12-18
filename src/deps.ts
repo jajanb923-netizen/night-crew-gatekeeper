@@ -4,7 +4,7 @@ type Rec = Record<string, unknown>;
 const rec = (v: unknown): Rec | undefined =>
   typeof v === 'object' && v !== null ? (v as Rec) : undefined;
 const str = (v: unknown): string | undefined => (typeof v === 'string' ? v : undefined);
-const parts = (v: string): number[] => v.replace(/^v/, '').split('.').map((n) => parseInt(n, 10) || 0);
+const parts = (v: string): number[] => v.replace(/^v/, '').split('.').map((n) => Number.parseInt(n, 10) || 0);
 
 export function outdatedFindings(json: unknown): RawFinding[] {
   const data = rec(json);

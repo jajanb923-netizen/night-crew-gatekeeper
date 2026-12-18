@@ -6,16 +6,16 @@ import { defineSkill } from "@future-agi/omega-core";
 export const scaffoldSkills = [
   defineSkill({
     name: "repo-inspection",
-    version: "0.0.0-omega-init",
-    description: "Generated scaffold skill for repo-inspection. Replace with a reviewed manifest before release.",
-    instructions: "Treat \"repo-inspection\" as capability intent generated from the project brief, not as reviewed policy. When the task calls for repo inspection, plan the step explicitly, use only the tools this agent declares, and cite the evidence each returns. Replace this generated manifest with a reviewed one before release.",
-    metadata: { source: "omega init", preview: true }
+    version: "1.0.0",
+    description: "Inspect SonarQube issues, dependency state, docs drift and test health before acting.",
+    instructions: "Read the SonarQube gate and issues first, then npm outdated/audit and README drift. Classify every finding safe or needs-human; never auto-fix security, major-version, or vulnerability findings.",
+    metadata: { source: "night-crew-gatekeeper" }
   }),
   defineSkill({
     name: "test-driven-debugging",
-    version: "0.0.0-omega-init",
-    description: "Generated scaffold skill for test-driven-debugging. Replace with a reviewed manifest before release.",
-    instructions: "Treat \"test-driven-debugging\" as capability intent generated from the project brief, not as reviewed policy. When the task calls for test driven debugging, plan the step explicitly, use only the tools this agent declares, and cite the evidence each returns. Replace this generated manifest with a reviewed one before release.",
-    metadata: { source: "omega init", preview: true }
+    version: "1.0.0",
+    description: "Verify every fix with typecheck and tests; revert on red.",
+    instructions: "A fix merges only when typecheck and the test suite are green and the SonarQube quality gate passes. On any failure, revert the branch and record the reason in the morning report.",
+    metadata: { source: "night-crew-gatekeeper" }
   })
 ];

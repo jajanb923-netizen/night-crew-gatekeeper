@@ -70,7 +70,7 @@ async function verifyAndMerge(
   const nameOnly = await git(['diff', '--name-only', `main...${branch}`], cfg.cwd);
   const files = nameOnly.stdout.split('\n').filter(Boolean);
   const stat = await git(['diff', '--shortstat', `main...${branch}`], cfg.cwd);
-  const added = Number(/(\d+) insertion/.exec(stat.stdout)?.[1] ?? 0);
+  const added = Number(stat.stdout.split(' insertion')[0].split(', ').pop() ?? 0) || 0;
   const guard = diffGuard(files.filter((p) => p !== 'package-lock.json'), added);
 
   const checks = await runChecks(cfg.cwd);
